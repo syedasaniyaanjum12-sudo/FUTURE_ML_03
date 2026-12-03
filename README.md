@@ -19,16 +19,7 @@ The provided `monster_com-job_sample(in).csv` contains 22,000 job postings and 1
 - Candidate comparison chart and CSV export
 - Editable required skills and scoring weights
 
-## Project structure
 
-```
-resume_screening_system/
-├── app.py
-├── requirements.txt
-├── README.md
-├── monster_com-job_sample(in).csv
-└── sample_candidates.csv
-```
 
 ## Setup
 
